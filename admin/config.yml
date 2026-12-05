@@ -1,0 +1,33 @@
+backend:
+  name: github
+  repo: xnva-labs/xnvalabs.web.id
+  branch: main
+  base_url: https://api.netlify.com
+  auth_endpoint: auth
+media_folder: "assets/uploads"
+public_folder: "/assets/uploads"
+site_url: "https://xnvalabs.web.id"
+display_url: "https://xnvalabs.web.id"
+locale: "id"
+collections:
+  - name: "projects"
+    label: "Project History"
+    files:
+      - name: "registry"
+        label: "Daftar Proyek XNVA"
+        file: "content/projects.json"
+        format: "json"
+        fields:
+          - label: "Proyek"
+            name: "projects"
+            widget: "list"
+            summary: "{{fields.name}} — {{fields.status}}"
+            fields:
+              - { label: "Nama proyek", name: "name", widget: "string" }
+              - { label: "Kategori", name: "category", widget: "string" }
+              - { label: "Status", name: "status", widget: "string" }
+              - { label: "Deskripsi", name: "description", widget: "text" }
+              - { label: "Tahap pengembangan", name: "stage", widget: "string", required: false }
+  - name: "site_pages"
+    label: "Konten halaman (tahap berikutnya)"
+    files: []

@@ -1,0 +1,109 @@
+{
+  "projects": [
+    {
+      "name": "XNAI",
+      "category": "AI assistant & intelligence layer",
+      "status": "Core direction / in development",
+      "description": "The intelligence layer and assistant within the XNVA ecosystem. Its interface direction includes conversation, audio, camera context, memory, a library, progress tracking, and automation. XNAI is also being developed as the interactive guide for the XNVA website.",
+      "stage": "System concept and interface experience"
+    },
+    {
+      "name": "SmartEyeX",
+      "category": "AI / wearable",
+      "status": "Product concept and UI prototype",
+      "description": "A smart-glasses concept designed as a personal AI learning companion, combining computer vision, AI, audio interaction, memory, and smartphone computing. Hardware direction includes a camera, microphone, Bluetooth connectivity, and bone-conduction audio. XNAI serves as its intelligence layer.",
+      "stage": "Concept research and experience design"
+    },
+    {
+      "name": "ENGINE-X",
+      "category": "Education / engineering",
+      "status": "Development concept",
+      "description": "A Mechanical Engineering learning platform that turns engineering topics into more interactive, visual, and experimental experiences through simulation, visualization, and project-based approaches.",
+      "stage": "Education platform concept"
+    },
+    {
+      "name": "Anakteknik",
+      "category": "Game / education",
+      "status": "Educational game concept",
+      "description": "A Mechanical Engineering educational game direction that evolved from the “Baja Hidup – Gen Z Edition” concept into the Anakteknik identity. The aim is to bring engineering learning closer to the world of games.",
+      "stage": "Gameplay concept and mobile development"
+    },
+    {
+      "name": "SIGNAL",
+      "category": "Technology research",
+      "status": "Research-oriented concept",
+      "description": "An exploration area for concepts related to signals, electromagnetics, sensing, communication, and energy systems. Research is organized from phenomena to models, simulations, experiments, and possible applications, without presenting concepts as validated technology.",
+      "stage": "Research exploration"
+    },
+    {
+      "name": "IKASAT — Ikatan Anti Satan",
+      "category": "Initiative / long-term research",
+      "status": "Long-term concept",
+      "description": "A long-term conceptual dossier recorded in the portfolio, associated with advanced aerospace and defensive systems. Presented as idea documentation, not an operational system or validated capability.",
+      "stage": "Long-term concept"
+    },
+    {
+      "name": "GQR",
+      "category": "Future technology",
+      "status": "Long-term concept",
+      "description": "A future-oriented concept exploring current engineering limits, possible technology architectures, system mechanisms, and feasibility and cost constraints.",
+      "stage": "Long-term concept"
+    },
+    {
+      "name": "A Life in Vortex",
+      "category": "Game / simulation",
+      "status": "Long-term game concept",
+      "description": "A persistent online digital-life simulation concept with living environments, online systems, world-building, and long-term player progression.",
+      "stage": "Concept"
+    },
+    {
+      "name": "SSE — Siantara Studio Engine",
+      "category": "Tools / engine",
+      "status": "Development concept",
+      "description": "A tooling and engine direction intended to support the creation of digital experiences, simulations, and interactive projects.",
+      "stage": "Concept"
+    },
+    {
+      "name": "Smart Digital Cirebon",
+      "category": "Digital systems / civic",
+      "status": "Ecosystem concept",
+      "description": "A city-oriented digital services platform concept connecting information, community, and digital utilities in one ecosystem. Initial planning identifies PostgreSQL as a preferred database direction.",
+      "stage": "Concept"
+    },
+    {
+      "name": "XMeet",
+      "category": "Collaboration / coordination",
+      "status": "Concept",
+      "description": "A coordination, leadership, and collaboration layer developed from the XCore naming exploration, intended to connect project activity, groups, and the AI ecosystem.",
+      "stage": "Concept"
+    },
+    {
+      "name": "XNVA Foundation",
+      "category": "Education / community",
+      "status": "Ecosystem concept",
+      "description": "An education ecosystem direction focused on technology access, community, discussion, collaboration, and creator development. Recorded as a distinct concept within the XNVA ecosystem.",
+      "stage": "Concept"
+    },
+    {
+      "name": "Aly’s Game",
+      "category": "Game / experiment",
+      "status": "Small experimental project",
+      "description": "A small game project recorded in the XNVA ecosystem development direction.",
+      "stage": "Experiment"
+    },
+    {
+      "name": "LABS EXPERIMENT.PBC",
+      "category": "Virtual engineering",
+      "status": "Coming-soon concept",
+      "description": "A virtual workbench concept for assembling electronic components, connecting pins, writing code, and testing simulations before building a physical prototype.",
+      "stage": "Concept"
+    },
+    {
+      "name": "Future Divisions",
+      "category": "Future infrastructure",
+      "status": "Long-term roadmap",
+      "description": "A set of long-term exploration areas including Satellite X, humanoid robotics, and the Eco Technology Division. These remain roadmap concepts until validation and implementation are available.",
+      "stage": "Long-term roadmap"
+    }
+  ]
+}

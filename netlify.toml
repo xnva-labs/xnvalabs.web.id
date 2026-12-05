@@ -1,0 +1,31 @@
+[build]
+  publish = "."
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+
+[[headers]]
+  for = "/sitemap.xml"
+  [headers.values]
+    Content-Type = "application/xml; charset=utf-8"
+
+[[headers]]
+  for = "/BingSiteAuth.xml"
+  [headers.values]
+    Content-Type = "application/xml; charset=utf-8"
+
+[[redirects]]
+  from = "/portofolio-founder-fajar-muhaji/"
+  to = "/founder.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/portofolio-xnva-labs-xnvagroup/"
+  to = "/projects.html"
+  status = 301
+  force = true
